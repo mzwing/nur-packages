@@ -86,7 +86,7 @@
   cutlassSrc = fetchPinnedSubmodule pins.cutlass;
 
   # Cross-platform pnpm store hash refreshed by update-hashes
-  pnpmDepsHash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
+  pnpmDepsHash = "sha256-TvM5BQKjmEcqd4ixxD+F6jSfhPGZt1h7qep3Zt9L3DI=";
 
   effectiveStdenv =
     if cudaSupport
